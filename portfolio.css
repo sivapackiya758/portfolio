@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+.header{
+    top:0;
+    left:0;
+    width:100%;
+    padding: 35px 12%;
+    background-color:rgb(89, 132, 170);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index:100;
+    
+}
+.log{
+    font-size: 25px;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.log:{
+    color:rgb(82, 82, 197);
+    text-shadow: 0 0 25px rgb(82, 82, 197),0 0 25px rgb(82, 82, 197);
+    transition: scale(1.1);
+}
+span{
+    color:rgb(82, 82, 197);
+}
+.navbar a{
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    margin: 0 20px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+
+}
+.navbar a:hover,.navbar a:active{
+    color:rgb(82, 82, 197);
+    border-bottom: 3px solid rgb(82, 82, 197);
+}
+.contact{
+    padding: 10px 28px;
+    background-color: white;
+    color: black;
+    border: 2px solid transparent;
+    border-radius:8px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition:0.3s ease;
+
+}
+.contact:hover{
+    background-color:rgb(82, 82, 197);
+    box-shadow: 0 0 25px;
+    color:blueviolet;
+}
+.home1{
+    width:100%;
+    min-height: 100vh;
+    background-color:rgb(46, 46, 58);
+    display: flex;
+    align-items: center;
+    gap:7cm;
+    padding:30px 12% 0;
+
+}
+.home2{
+    max-width: 800px;
+}
+.home2 h3{
+    font-size: 42px;
+    line-height: 1.2;
+}
+.home2 p{font-size: 18px;
+    margin: 25px 0 30px;
+     
+}
+.box{
+    width:345px;
+    display:flex;
+    gap:2px;
+}
+.box1{
+    padding: 15px 28px;
+    background-color: black;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 18px;
+    letter-spacing:;
+    font-weight: 600;
+transition: 0.3s ease;
+cursor:pointer;
+}
+.box1:hover{
+    background-color: white;
+    color: black;
+    border:2px solid black;
+}
+.box2{
+    padding:15px 28px;
+    background-color: rgb(82, 82, 197);
+    color: white;
+    border:2px solid black;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    cursor:pointer;
+}
+.box2:hover{
+    border-radius: 5%;
+    width:660px;
+}
+.img1 img{
+    border-radius: 50%;
+    width:550px;
+
+}
+#j{
+    color:rgb(46, 46, 58);
+    zoom:100%;
+}
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12% 8%;
+    gap:10px;
+    background-color: rgb(214, 214, 248);
+
+}
+.about-img img{
+    position: relative;
+    width:450px;
+    height: 450px;
+
+box-shadow: 0 0 25px rgb(82, 82, 197),0 0 50px rgb(82, 82, 197);
+border-radius: 50%;
+}
+.about-content h2{
+    text-align: left;
+    color: white;
+    font-size: 42px;
+
+}
+.about-content h3{
+    font-size: 62px;
+    color:rgb(82, 82, 197);
+
+}
+.about-content p{
+    color:rgb(46, 46, 58);
+    font-size: 20px;
+    margin: 2px 0 3px;
+}
+.education{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12% 8%;
+    gap:10px;
+    background-color: rgb(125, 125, 139);
+
+}
+
+#h{
+    color:orangered;
+margin-bottom: 100px;
+    zoom:100%;
+}
+#i{
+    color:blue;
+}
+#k{
+    color:yellow;
+}
+#e{
+    color:blueviolet;
+}
+#d{
+    color:rgb(230, 190, 12)
+}
+
+.i{
+    position: relative;
+    margin-bottom:40px;
+}
+.e{
+    position: relative;
+    margin-bottom: 30px;
+}
+.l{
+    position: relative;
+    margin-bottom: 30px;
+
+}
+.d{
+    position: relative;
+    margin-bottom:30px;
+}
+.skills{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12% 8%;
+    gap:10px;
+    background-color: rgb(61, 61, 104);
+
+}
+.skills h2{
+    text-align: left;
+    color: white;
+    font-size: 62px;
+}
+.skills h3{
+    font-size: 42px;
+    color:rgb(82, 82, 197);
+}
+.skills p{
+    color:rgb(89, 132, 170);
+    font-size: 20px;
+    margin: 2px 0 3px;
+}
+.education h2{
+    text-align: left;
+    color: white;
+    font-size: 62px;
+}
+.education h3{
+    text-align: left;
+    color: rgb(82, 82, 197);
+    font-size: 62px;
+}
+.education h4{
+    text-align: left;
+    color: white;
+    font-size: 62px;
+}
+.education p{
+    text-align: left;
+    color: white;
+    font-size: 72px;
+}
+.education h5{
+    text-align: left;
+    color: white;
+    font-size: 62px;
+}
+.education h1{
+    text-align: left;
+    color: white;
+    font-size: 62px;
+}
